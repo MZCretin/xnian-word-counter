@@ -1,0 +1,27 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { uiText } from '../../i18n/catalog';
+import Workbench from '../../components/Workbench.astro';
+import en from '../../i18n/ui/en/word-counter.json';
+interface Props {
+  locale: Locale;
+}
+const text = uiText(en, 'word-counter', Astro.props.locale);
+---
+
+<Workbench
+  labels={{
+    reset: text.reset,
+    error: text.error,
+    content: text.content,
+    words: text.words,
+    chars: text.chars,
+    compact: text.compact,
+    paragraphs: text.paragraphs,
+    read: text.read,
+  }}
+/>
+<script>
+  import { words } from '../../lib/workbench/typing';
+  words();
+</script>

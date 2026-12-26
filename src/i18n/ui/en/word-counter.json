@@ -1,0 +1,10 @@
+{
+  "reset": "Reset",
+  "error": "Check the values or file and try again.",
+  "content": "Your text",
+  "words": "Words",
+  "chars": "Characters",
+  "compact": "Without whitespace",
+  "paragraphs": "Paragraphs",
+  "read": "Reading time (min)"
+}
